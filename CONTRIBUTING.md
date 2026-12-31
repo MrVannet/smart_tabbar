@@ -27,6 +27,7 @@ In `example`:
 
 ```sh
 flutter test tool/screenshots_test.dart
+flutter test tool/listing_picture_test.dart # The small picture on pub.dev
 flutter test tool/gif_frames_test.dart && sh tool/make_gifs.sh # macOS
 flutter test tool/check_docs_test.dart # Compiles the code in the docs
 ```
