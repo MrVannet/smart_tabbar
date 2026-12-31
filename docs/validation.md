@@ -13,17 +13,20 @@ Run on 31 December 2026 with Flutter 3.47.5 on an Apple M4 with macOS 27.2.
 | Example app tests | 8 pass, on screens 320, 800 and 1400 wide |
 | Code in the README | 8 blocks compile |
 | Integration tests, iPhone 17 simulator, iOS 27.2 | 2 pass: every style with taps and swipes |
-| `dart pub publish --dry-run` | Only warns about files that are not committed yet |
+| `dart pub publish --dry-run` | No warnings |
+| [CI on `main`](https://github.com/MrVannet/smart_tabbar/actions/runs/52940210664) | All 9 jobs pass |
 
 ## Builds of the example
 
 | Platform | Result |
 | --- | --- |
-| Android, debug APK | Builds |
+| Android, debug APK, and release APK in CI | Builds |
 | iOS, simulator | Builds and runs |
+| iOS, release without signing, in CI | Builds |
 | macOS, release and profile | Builds and runs |
 | Web, release | Builds |
-| Windows, Linux | Not built: they need their own machines. CI has jobs for them |
+| Windows, release, in CI | Builds, not run |
+| Linux, release, in CI | Builds, not run |
 
 ## Frame times
 
@@ -52,6 +55,7 @@ in three more runs of that style, where the worst frames took 3.2, 3.5 and
 
 ## Not checked
 
+- The example running on Windows and Linux. CI only builds it there.
 - Phones and tablets. Frame times there, above all of Liquid Glass on older
   Android phones, are not known.
 - Haptic feedback on a real device. Tests only check that it is requested.
