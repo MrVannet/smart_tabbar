@@ -15,10 +15,12 @@ topics:
 
 # The first one is the small picture in the search results of pub.dev.
 screenshots:
-  - description: All 13 styles in light and dark mode
-    path: screenshots/overview.png
+  - description: The Liquid Glass tab bar, light and dark
+    path: screenshots/liquid_glass.png
   - description: The Liquid Glass indicator flows between the tabs
     path: screenshots/styles/liquidGlass.gif
+  - description: All 13 styles in light and dark mode
+    path: screenshots/overview.png
 
 environment:
   sdk: ^3.13.0
