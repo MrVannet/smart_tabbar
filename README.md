@@ -1,39 +1,27 @@
-<!--
-This README describes the package. If you publish this package to pub.dev,
-this README's contents appear on the landing page for your package.
+# smart_tabbar
 
-For information about how to write a good package README, see the guide for
-[writing package pages](https://dart.dev/tools/pub/writing-package-pages).
+A smart tab bar package for Flutter.
 
-For general information about developing packages, see the Dart guide for
-[creating packages](https://dart.dev/guides/libraries/create-packages)
-and the Flutter guide for
-[developing packages and plugins](https://flutter.dev/to/develop-packages).
--->
+> **In early development.** The package has no tab bar widgets yet and is
+> not on pub.dev.
 
-TODO: Put a short description of the package here that helps potential users
-know whether this package might be useful for them.
+## Requirements
 
-## Features
+- Dart 3.13.4 or later
 
-TODO: List what your package can do. Maybe include images, gifs, or videos.
+## Development
 
-## Getting started
-
-TODO: List prerequisites and provide or point to information on how to
-start using the package.
-
-## Usage
-
-TODO: Include short and useful examples for package users. Add longer examples
-to `/example` folder.
-
-```dart
-const like = 'sample';
+```sh
+flutter pub get
+flutter analyze
+flutter test
 ```
 
-## Additional information
+## Issues
 
-TODO: Tell users more about the package: where to find more information, how to
-contribute to the package, how to file issues, what response they can expect
-from the package authors, and more.
+Report bugs and ideas in the
+[issue tracker](https://github.com/MrVannet/smart_tabbar/issues).
+
+## License
+
+MIT. See [LICENSE](LICENSE).

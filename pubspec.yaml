@@ -1,7 +1,8 @@
 name: smart_tabbar
-description: "A new Flutter package project."
+description: "A smart tab bar package for Flutter apps. In early development, with no widgets available yet."
 version: 0.0.1
-homepage:
+repository: https://github.com/MrVannet/smart_tabbar
+issue_tracker: https://github.com/MrVannet/smart_tabbar/issues
 
 environment:
   sdk: ^3.13.4
