@@ -1,0 +1,25 @@
+# Development files that package users do not need.
+.dart_tool/
+.DS_Store
+*.iml
+/.github/
+/.idea/
+/CONTRIBUTING.md
+/build/
+/coverage/
+/dart_test.yaml
+/doc/api/
+/docs/
+/pubspec.lock
+/test/
+/example/build/
+/example/integration_test/
+/example/ios/Flutter/ephemeral/
+/example/macos/Flutter/ephemeral/
+/example/test/
+/example/test_driver/
+/example/tool/
+/screenshots/animations/
+/screenshots/app/
+/screenshots/styles/*
+!/screenshots/styles/liquidGlass.gif
