@@ -4,6 +4,7 @@ import 'package:smart_tabbar/smart_tabbar.dart';
 
 import '../widgets/common.dart';
 import 'gallery_screen.dart';
+import 'liquid_glass_screen.dart';
 
 /// Answers to "how do I ...".
 class RecipesScreen extends StatelessWidget {
@@ -13,6 +14,7 @@ class RecipesScreen extends StatelessWidget {
   Widget build(BuildContext context) => const PageBody(
     child: CardGrid(
       children: [
+        _GlassScreen(),
         _DynamicTabs(),
         _DisabledTabs(),
         _Checkout(),
@@ -20,6 +22,22 @@ class RecipesScreen extends StatelessWidget {
         _CustomTabs(),
         _CupertinoTabs(),
       ],
+    ),
+  );
+}
+
+class _GlassScreen extends StatelessWidget {
+  const _GlassScreen();
+
+  @override
+  Widget build(BuildContext context) => Section(
+    title: 'A screen with Liquid Glass',
+    subtitle: 'Home, Order and Setting scroll behind the bar',
+    child: FilledButton.tonal(
+      onPressed: () => Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => const LiquidGlassScreen()),
+      ),
+      child: const Text('Open the screen'),
     ),
   );
 }
